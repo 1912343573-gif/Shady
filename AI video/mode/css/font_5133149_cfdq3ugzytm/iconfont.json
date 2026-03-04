@@ -1,0 +1,37 @@
+{
+  "id": "5133149",
+  "name": "iconfont",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "1301354",
+      "name": "扳手",
+      "font_class": "banshou",
+      "unicode": "e659",
+      "unicode_decimal": 58969
+    },
+    {
+      "icon_id": "13525493",
+      "name": "翻译",
+      "font_class": "fanyi",
+      "unicode": "e611",
+      "unicode_decimal": 58897
+    },
+    {
+      "icon_id": "16783309",
+      "name": "智能展示",
+      "font_class": "zhinengzhanshi",
+      "unicode": "e871",
+      "unicode_decimal": 59505
+    },
+    {
+      "icon_id": "19813150",
+      "name": "weather",
+      "font_class": "weather",
+      "unicode": "e6c9",
+      "unicode_decimal": 59081
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+/* 基础 CSS 重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;  /* 让元素的宽高包含内边距和边框，布局更友好 */
+}
+
+/* 可选：去掉链接的下划线 */
+a {
+  text-decoration: none;
+}
+
+/* 可选：去掉列表的默认样式 */
+ul, ol {
+  list-style: none;
+}
+/* 去除所有无序列表和有序列表的默认样式 */
+ul, ol {
+  list-style: none;
+  padding: 0;  /* 可选：去除左内边距 */
+  margin: 0;   /* 可选：去除上下外边距 */
+}
+
+/* 或者只针对特定的列表类 */
+.custom-list {
+  list-style: none;
+  padding-left: 0;
+}
+image{border: none;}
+
+ul, ol {
+  list-style: none;  /* 去除列表标记（圆点/数字） */
+  padding: 0;        /* 去除默认左内边距 */
+  margin: 0;         /* 去除默认外边距 */
+}
+figure {
+    display: inline-block;
+    text-align: center;  /* 文字居中 */
+}
+.header {
+    width: 100%;
+    height: 400px;     /* 固定header高度，比如400px */
+    overflow: hidden;  /* 超出部分隐藏 */
+    position: relative;
+}
+
+.header img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* 覆盖整个区域，可能会裁剪左右两边 */
+    /* object-fit: contain;   完整显示，可能会留白 */
+}
